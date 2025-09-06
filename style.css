@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eff4f4;
+  padding: 20px;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+}
+h1 {
+  text-align: center;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 7px 0;
+  border: 1px solid black;
+  border-radius: 25px;
+}
+button {
+  padding: 10px 15px;
+  background: #206cbe;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: #013c7a;
+}
+.message {
+  margin: 10px 0;
+  font-weight: bold;
+}
+.error {
+  color: red;
+}
+.success {
+  color: green;
+}
+.employee-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+}
+.delete-btn {
+  background: #ff0019;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background: #a6101f;
+}
